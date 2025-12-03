@@ -1,0 +1,63 @@
+@import "tailwindcss";
+
+:root {
+  --sage-green: #8FA88E;
+  --sage-green-light: #B5C9B4;
+  --sage-green-dark: #6B8269;
+  --beige: #E8DCC4;
+  --beige-light: #F5F0E8;
+  --earth-brown: #8B6F47;
+  --earth-terracotta: #C4876F;
+  --off-white: #FAFAF8;
+  --charcoal: #2D2D2A;
+}
+
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: var(--off-white);
+  color: var(--charcoal);
+}
+
+h1 {
+  font-size: 1.875rem;
+  font-weight: 700;
+  line-height: 2.25rem;
+}
+
+h2 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  line-height: 2rem;
+}
+
+h3 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  line-height: 1.75rem;
+}
+
+h4 {
+  font-size: 1.125rem;
+  font-weight: 500;
+  line-height: 1.5rem;
+}
+
+p {
+  font-size: 0.875rem;
+  line-height: 1.5rem;
+}
+
+button {
+  font-size: 1rem;
+  font-weight: 500;
+}
